@@ -1,0 +1,814 @@
+Time
+#
+Log Message
+8.3s	0	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s	1	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s	2	0.00s - to python to disable frozen modules.
+8.3s	3	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s	4	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s	5	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s	6	0.00s - to python to disable frozen modules.
+8.9s	7	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+113.3s	8	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	9	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	10	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	11	Using CPython 3.11.18
+113.3s	12	Creating virtual environment at: venv
+113.3s	13	Activate with: source venv/bin/activate
+113.3s	14	
+113.3s	15	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	16	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	17	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	18	Using CPython 3.11.18
+113.3s	19	Creating virtual environment at: venv
+113.3s	20	Activate with: source venv/bin/activate
+114.3s	21	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+114.3s	22	
+114.3s	23	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+113.3s	24	Pointcept at 314afb3 2023-12-31
+113.3s	25	OK 2.8.0+cu126 Tesla T4
+113.5s	26	/kaggle/working
+183.3s	27	rooms in Area_5: 68
+183.3s	28	checkpoint: 529 MB
+183.7s	29	-rw-r--r-- 1 root root  8783 Nov  7 16:16 analyze.py
+183.7s	30	-rw-r--r-- 1 root root 18905 Nov  7 16:16 run_exp.py
+183.7s	31	-rw-r--r-- 1 root root  5777 Nov  7 16:16 sal_gpu.py
+183.7s	32	-rw-r--r-- 1 root root  6349 Nov  7 16:16 samplers.py
+183.7s	33	1
+243.2s	34	[model] config.py not found, using the built-in S3DIS config
+243.2s	35	[model] backbone: missing=0 unexpected=0
+243.2s	36	[model] head: missing=0 unexpected=0
+243.2s	37	[selftest] curv: max |gpu - numpy| = 1.51e-07
+243.2s	38	[selftest] col: max |gpu - numpy| = 1.40e-07
+243.2s	39	[selftest] rank correlation with kNN(k=16) curvature: 0.978
+243.2s	40	[selftest] 180535 points: curvature 25.9 ms, colour 23.6 ms
+243.2s	41	[1/2] WC_1  44s
+277.2s	42	[2/2] WC_2  78s
+277.2s	43	
+277.2s	44	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+277.2s	45	full               1.00  0.862    0.829     0.0   771.9   8.2
+277.2s	46	cws_isprs          0.50  0.696    0.732    24.0   478.7   6.0
+277.2s	47	fps                0.50  0.696    0.776   578.8   491.6   3.7
+277.2s	48	grid_coarse        0.50  0.823    0.736   541.9   374.4   7.9
+277.2s	49	ours               0.50  0.709    0.808    21.8   484.8   4.7
+277.2s	50	ours_gc_sched      0.50  0.749    0.825    40.5   485.4   4.7
+277.2s	51	ours_sched         0.50  0.709    0.808    21.7   483.4   4.7
+277.2s	52	random             0.50  0.714    0.773     1.3   486.7   4.1
+277.2s	53	voxel              0.50  0.694    0.772   510.6   491.3   3.7
+277.2s	54	cws_isprs          0.25  0.486    0.621    23.4   307.8   5.8
+277.2s	55	fps                0.25  0.556    0.530   318.5   362.3   1.1
+277.2s	56	grid_coarse        0.25  0.719    0.633   507.9   251.0   8.5
+277.2s	57	ours               0.25  0.606    0.704    21.5   337.5   2.5
+277.2s	58	ours_gc_sched      0.25  0.604    0.687    40.4   336.5   2.5
+277.2s	59	ours_sched         0.25  0.606    0.704    21.5   338.0   2.5
+277.2s	60	random             0.25  0.574    0.537     0.9   339.0   2.1
+277.2s	61	voxel              0.25  0.569    0.571   506.1   346.1   1.5
+277.2s	62	cws_isprs          0.15  0.252    0.373    23.5   236.5   5.1
+277.2s	63	fps                0.15  0.167    0.013   205.1   291.7   0.2
+277.2s	64	grid_coarse        0.15  0.624    0.558   475.4   192.8   8.6
+277.2s	65	ours               0.15  0.477    0.464    21.5   267.2   1.5
+277.2s	66	ours_gc_sched      0.15  0.519    0.529    40.3   258.3   2.0
+277.2s	67	ours_sched         0.15  0.445    0.489    21.6   258.0   2.0
+277.2s	68	random             0.15  0.499    0.215     0.4   267.8   1.2
+277.2s	69	voxel              0.15  0.415    0.163   494.3   276.9   0.7
+277.2s	70	cws_isprs          0.10  0.187    0.334    22.9   193.4   4.2
+277.2s	71	fps                0.10  0.001    0.000   147.7   242.6   0.0
+277.2s	72	grid_coarse        0.10  0.569    0.572   470.9   133.8   8.7
+277.2s	73	ours               0.10  0.256    0.139    21.6   224.9   1.0
+277.2s	74	ours_gc_sched      0.10  0.361    0.311    40.3   205.4   1.8
+277.2s	75	ours_sched         0.10  0.225    0.321    21.5   211.6   1.7
+277.2s	76	random             0.10  0.308    0.046     0.4   227.6   0.8
+277.2s	77	voxel              0.10  0.087    0.009   474.6   249.9   0.4
+277.2s	78	cws_isprs          0.05  0.099    0.109    26.2   140.1   2.7
+277.2s	79	fps                0.05  0.000    0.000    96.9   182.3   0.0
+277.2s	80	grid_coarse        0.05  0.545    0.314   448.0    95.4   9.1
+277.2s	81	ours               0.05  0.013    0.001    62.1   171.5   0.5
+277.2s	82	ours_gc_sched      0.05  0.069    0.030    40.4   155.9   0.9
+277.2s	83	ours_sched         0.05  0.048    0.019    42.7   154.4   0.9
+277.2s	84	random             0.05  0.016    0.003     1.2   170.0   0.4
+277.2s	85	voxel              0.05  0.000    0.000   447.8   180.8   0.2
+277.2s	86	
+277.2s	87	Saved smoke.json and smoke.npz
+279.7s	88	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+279.7s	89	baseline OK
+400.5s	90	[model] config.py not found, using the built-in S3DIS config
+400.5s	91	[model] backbone: missing=0 unexpected=0
+400.5s	92	[model] head: missing=0 unexpected=0
+400.5s	93	[1/68] WC_1  111s
+500.3s	94	[2/68] WC_2  211s
+665.0s	95	[3/68] conferenceRoom_1  376s
+999.8s	96	[4/68] conferenceRoom_2  710s
+1253.8s	97	[5/68] conferenceRoom_3  964s
+1838.3s	98	[6/68] hallway_1  1549s
+2026.6s	99	[7/68] hallway_10  1737s
+2144.3s	100	[8/68] hallway_11  1855s
+2262.6s	101	[9/68] hallway_12  1973s
+2463.8s	102	[10/68] hallway_13  2174s
+2575.9s	103	[11/68] hallway_14  2287s
+2776.2s	104	[12/68] hallway_15  2487s
+8.3s	105	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s	106	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s	107	0.00s - to python to disable frozen modules.
+8.3s	108	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s	109	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s	110	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s	111	0.00s - to python to disable frozen modules.
+8.9s	112	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+113.3s	113	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	114	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	115	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	116	Using CPython 3.11.18
+113.3s	117	Creating virtual environment at: venv
+113.3s	118	Activate with: source venv/bin/activate
+113.3s	119	
+113.3s	120	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	121	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	122	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	123	Using CPython 3.11.18
+113.3s	124	Creating virtual environment at: venv
+113.3s	125	Activate with: source venv/bin/activate
+114.3s	126	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+114.3s	127	
+114.3s	128	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+113.3s	129	Pointcept at 314afb3 2023-12-31
+113.3s	130	OK 2.8.0+cu126 Tesla T4
+113.5s	131	/kaggle/working
+183.3s	132	rooms in Area_5: 68
+183.3s	133	checkpoint: 529 MB
+183.7s	134	-rw-r--r-- 1 root root  8783 Nov  7 16:16 analyze.py
+183.7s	135	-rw-r--r-- 1 root root 18905 Nov  7 16:16 run_exp.py
+183.7s	136	-rw-r--r-- 1 root root  5777 Nov  7 16:16 sal_gpu.py
+183.7s	137	-rw-r--r-- 1 root root  6349 Nov  7 16:16 samplers.py
+183.7s	138	1
+243.2s	139	[model] config.py not found, using the built-in S3DIS config
+243.2s	140	[model] backbone: missing=0 unexpected=0
+243.2s	141	[model] head: missing=0 unexpected=0
+243.2s	142	[selftest] curv: max |gpu - numpy| = 1.51e-07
+243.2s	143	[selftest] col: max |gpu - numpy| = 1.40e-07
+243.2s	144	[selftest] rank correlation with kNN(k=16) curvature: 0.978
+243.2s	145	[selftest] 180535 points: curvature 25.9 ms, colour 23.6 ms
+243.2s	146	[1/2] WC_1  44s
+277.2s	147	[2/2] WC_2  78s
+277.2s	148	
+277.2s	149	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+277.2s	150	full               1.00  0.862    0.829     0.0   771.9   8.2
+277.2s	151	cws_isprs          0.50  0.696    0.732    24.0   478.7   6.0
+277.2s	152	fps                0.50  0.696    0.776   578.8   491.6   3.7
+277.2s	153	grid_coarse        0.50  0.823    0.736   541.9   374.4   7.9
+277.2s	154	ours               0.50  0.709    0.808    21.8   484.8   4.7
+277.2s	155	ours_gc_sched      0.50  0.749    0.825    40.5   485.4   4.7
+277.2s	156	ours_sched         0.50  0.709    0.808    21.7   483.4   4.7
+277.2s	157	random             0.50  0.714    0.773     1.3   486.7   4.1
+277.2s	158	voxel              0.50  0.694    0.772   510.6   491.3   3.7
+277.2s	159	cws_isprs          0.25  0.486    0.621    23.4   307.8   5.8
+277.2s	160	fps                0.25  0.556    0.530   318.5   362.3   1.1
+277.2s	161	grid_coarse        0.25  0.719    0.633   507.9   251.0   8.5
+277.2s	162	ours               0.25  0.606    0.704    21.5   337.5   2.5
+277.2s	163	ours_gc_sched      0.25  0.604    0.687    40.4   336.5   2.5
+277.2s	164	ours_sched         0.25  0.606    0.704    21.5   338.0   2.5
+277.2s	165	random             0.25  0.574    0.537     0.9   339.0   2.1
+277.2s	166	voxel              0.25  0.569    0.571   506.1   346.1   1.5
+277.2s	167	cws_isprs          0.15  0.252    0.373    23.5   236.5   5.1
+277.2s	168	fps                0.15  0.167    0.013   205.1   291.7   0.2
+277.2s	169	grid_coarse        0.15  0.624    0.558   475.4   192.8   8.6
+277.2s	170	ours               0.15  0.477    0.464    21.5   267.2   1.5
+277.2s	171	ours_gc_sched      0.15  0.519    0.529    40.3   258.3   2.0
+277.2s	172	ours_sched         0.15  0.445    0.489    21.6   258.0   2.0
+277.2s	173	random             0.15  0.499    0.215     0.4   267.8   1.2
+277.2s	174	voxel              0.15  0.415    0.163   494.3   276.9   0.7
+277.2s	175	cws_isprs          0.10  0.187    0.334    22.9   193.4   4.2
+277.2s	176	fps                0.10  0.001    0.000   147.7   242.6   0.0
+277.2s	177	grid_coarse        0.10  0.569    0.572   470.9   133.8   8.7
+277.2s	178	ours               0.10  0.256    0.139    21.6   224.9   1.0
+277.2s	179	ours_gc_sched      0.10  0.361    0.311    40.3   205.4   1.8
+277.2s	180	ours_sched         0.10  0.225    0.321    21.5   211.6   1.7
+277.2s	181	random             0.10  0.308    0.046     0.4   227.6   0.8
+277.2s	182	voxel              0.10  0.087    0.009   474.6   249.9   0.4
+277.2s	183	cws_isprs          0.05  0.099    0.109    26.2   140.1   2.7
+277.2s	184	fps                0.05  0.000    0.000    96.9   182.3   0.0
+277.2s	185	grid_coarse        0.05  0.545    0.314   448.0    95.4   9.1
+277.2s	186	ours               0.05  0.013    0.001    62.1   171.5   0.5
+277.2s	187	ours_gc_sched      0.05  0.069    0.030    40.4   155.9   0.9
+277.2s	188	ours_sched         0.05  0.048    0.019    42.7   154.4   0.9
+277.2s	189	random             0.05  0.016    0.003     1.2   170.0   0.4
+277.2s	190	voxel              0.05  0.000    0.000   447.8   180.8   0.2
+277.2s	191	
+277.2s	192	Saved smoke.json and smoke.npz
+279.7s	193	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+279.7s	194	baseline OK
+400.5s	195	[model] config.py not found, using the built-in S3DIS config
+400.5s	196	[model] backbone: missing=0 unexpected=0
+400.5s	197	[model] head: missing=0 unexpected=0
+400.5s	198	[1/68] WC_1  111s
+500.3s	199	[2/68] WC_2  211s
+665.0s	200	[3/68] conferenceRoom_1  376s
+999.8s	201	[4/68] conferenceRoom_2  710s
+1253.8s	202	[5/68] conferenceRoom_3  964s
+1838.3s	203	[6/68] hallway_1  1549s
+2026.6s	204	[7/68] hallway_10  1737s
+2144.3s	205	[8/68] hallway_11  1855s
+2262.6s	206	[9/68] hallway_12  1973s
+2463.8s	207	[10/68] hallway_13  2174s
+2575.9s	208	[11/68] hallway_14  2287s
+2776.2s	209	[12/68] hallway_15  2487s
+3611.1s	210	[13/68] hallway_2  3322s
+3806.2s	211	[14/68] hallway_3  3517s
+8.3s	212	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s	213	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s	214	0.00s - to python to disable frozen modules.
+8.3s	215	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s	216	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s	217	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s	218	0.00s - to python to disable frozen modules.
+8.9s	219	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+113.3s	220	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	221	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	222	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	223	Using CPython 3.11.18
+113.3s	224	Creating virtual environment at: venv
+113.3s	225	Activate with: source venv/bin/activate
+113.3s	226	
+113.3s	227	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	228	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	229	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	230	Using CPython 3.11.18
+113.3s	231	Creating virtual environment at: venv
+113.3s	232	Activate with: source venv/bin/activate
+114.3s	233	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+114.3s	234	
+114.3s	235	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+113.3s	236	Pointcept at 314afb3 2023-12-31
+113.3s	237	OK 2.8.0+cu126 Tesla T4
+113.5s	238	/kaggle/working
+183.3s	239	rooms in Area_5: 68
+183.3s	240	checkpoint: 529 MB
+183.7s	241	-rw-r--r-- 1 root root  8783 Nov  7 16:16 analyze.py
+183.7s	242	-rw-r--r-- 1 root root 18905 Nov  7 16:16 run_exp.py
+183.7s	243	-rw-r--r-- 1 root root  5777 Nov  7 16:16 sal_gpu.py
+183.7s	244	-rw-r--r-- 1 root root  6349 Nov  7 16:16 samplers.py
+183.7s	245	1
+243.2s	246	[model] config.py not found, using the built-in S3DIS config
+243.2s	247	[model] backbone: missing=0 unexpected=0
+243.2s	248	[model] head: missing=0 unexpected=0
+243.2s	249	[selftest] curv: max |gpu - numpy| = 1.51e-07
+243.2s	250	[selftest] col: max |gpu - numpy| = 1.40e-07
+243.2s	251	[selftest] rank correlation with kNN(k=16) curvature: 0.978
+243.2s	252	[selftest] 180535 points: curvature 25.9 ms, colour 23.6 ms
+243.2s	253	[1/2] WC_1  44s
+277.2s	254	[2/2] WC_2  78s
+277.2s	255	
+277.2s	256	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+277.2s	257	full               1.00  0.862    0.829     0.0   771.9   8.2
+277.2s	258	cws_isprs          0.50  0.696    0.732    24.0   478.7   6.0
+277.2s	259	fps                0.50  0.696    0.776   578.8   491.6   3.7
+277.2s	260	grid_coarse        0.50  0.823    0.736   541.9   374.4   7.9
+277.2s	261	ours               0.50  0.709    0.808    21.8   484.8   4.7
+277.2s	262	ours_gc_sched      0.50  0.749    0.825    40.5   485.4   4.7
+277.2s	263	ours_sched         0.50  0.709    0.808    21.7   483.4   4.7
+277.2s	264	random             0.50  0.714    0.773     1.3   486.7   4.1
+277.2s	265	voxel              0.50  0.694    0.772   510.6   491.3   3.7
+277.2s	266	cws_isprs          0.25  0.486    0.621    23.4   307.8   5.8
+277.2s	267	fps                0.25  0.556    0.530   318.5   362.3   1.1
+277.2s	268	grid_coarse        0.25  0.719    0.633   507.9   251.0   8.5
+277.2s	269	ours               0.25  0.606    0.704    21.5   337.5   2.5
+277.2s	270	ours_gc_sched      0.25  0.604    0.687    40.4   336.5   2.5
+277.2s	271	ours_sched         0.25  0.606    0.704    21.5   338.0   2.5
+277.2s	272	random             0.25  0.574    0.537     0.9   339.0   2.1
+277.2s	273	voxel              0.25  0.569    0.571   506.1   346.1   1.5
+277.2s	274	cws_isprs          0.15  0.252    0.373    23.5   236.5   5.1
+277.2s	275	fps                0.15  0.167    0.013   205.1   291.7   0.2
+277.2s	276	grid_coarse        0.15  0.624    0.558   475.4   192.8   8.6
+277.2s	277	ours               0.15  0.477    0.464    21.5   267.2   1.5
+277.2s	278	ours_gc_sched      0.15  0.519    0.529    40.3   258.3   2.0
+277.2s	279	ours_sched         0.15  0.445    0.489    21.6   258.0   2.0
+277.2s	280	random             0.15  0.499    0.215     0.4   267.8   1.2
+277.2s	281	voxel              0.15  0.415    0.163   494.3   276.9   0.7
+277.2s	282	cws_isprs          0.10  0.187    0.334    22.9   193.4   4.2
+277.2s	283	fps                0.10  0.001    0.000   147.7   242.6   0.0
+277.2s	284	grid_coarse        0.10  0.569    0.572   470.9   133.8   8.7
+277.2s	285	ours               0.10  0.256    0.139    21.6   224.9   1.0
+277.2s	286	ours_gc_sched      0.10  0.361    0.311    40.3   205.4   1.8
+277.2s	287	ours_sched         0.10  0.225    0.321    21.5   211.6   1.7
+277.2s	288	random             0.10  0.308    0.046     0.4   227.6   0.8
+277.2s	289	voxel              0.10  0.087    0.009   474.6   249.9   0.4
+277.2s	290	cws_isprs          0.05  0.099    0.109    26.2   140.1   2.7
+277.2s	291	fps                0.05  0.000    0.000    96.9   182.3   0.0
+277.2s	292	grid_coarse        0.05  0.545    0.314   448.0    95.4   9.1
+277.2s	293	ours               0.05  0.013    0.001    62.1   171.5   0.5
+277.2s	294	ours_gc_sched      0.05  0.069    0.030    40.4   155.9   0.9
+277.2s	295	ours_sched         0.05  0.048    0.019    42.7   154.4   0.9
+277.2s	296	random             0.05  0.016    0.003     1.2   170.0   0.4
+277.2s	297	voxel              0.05  0.000    0.000   447.8   180.8   0.2
+277.2s	298	
+277.2s	299	Saved smoke.json and smoke.npz
+279.7s	300	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+279.7s	301	baseline OK
+400.5s	302	[model] config.py not found, using the built-in S3DIS config
+400.5s	303	[model] backbone: missing=0 unexpected=0
+400.5s	304	[model] head: missing=0 unexpected=0
+400.5s	305	[1/68] WC_1  111s
+500.3s	306	[2/68] WC_2  211s
+665.0s	307	[3/68] conferenceRoom_1  376s
+999.8s	308	[4/68] conferenceRoom_2  710s
+1253.8s	309	[5/68] conferenceRoom_3  964s
+1838.3s	310	[6/68] hallway_1  1549s
+2026.6s	311	[7/68] hallway_10  1737s
+2144.3s	312	[8/68] hallway_11  1855s
+2262.6s	313	[9/68] hallway_12  1973s
+2463.8s	314	[10/68] hallway_13  2174s
+2575.9s	315	[11/68] hallway_14  2287s
+2776.2s	316	[12/68] hallway_15  2487s
+3611.1s	317	[13/68] hallway_2  3322s
+3806.2s	318	[14/68] hallway_3  3517s
+3959.9s	319	[15/68] hallway_4  3670s
+4436.9s	320	[16/68] hallway_5  4147s
+4604.3s	321	[17/68] hallway_6  4315s
+4797.9s	322	[18/68] hallway_7  4508s
+4873.6s	323	[19/68] hallway_8  4584s
+5061.3s	324	[20/68] hallway_9  4772s
+5250.3s	325	[21/68] lobby_1  4961s
+5380.2s	326	[22/68] office_1  5091s
+5498.9s	327	[23/68] office_10  5210s
+5635.6s	328	[24/68] office_11  5346s
+5770.4s	329	[25/68] office_12  5481s
+5944.2s	330	[26/68] office_13  5655s
+6144.5s	331	[27/68] office_14  5855s
+6361.8s	332	[28/68] office_15  6072s
+6478.6s	333	[29/68] office_16  6189s
+6636.9s	334	[30/68] office_17  6348s
+6848.4s	335	[31/68] office_18  6559s
+7128.3s	336	[32/68] office_19  6839s
+7266.5s	337	[33/68] office_2  6977s
+7345.4s	338	[34/68] office_20  7056s
+7694.9s	339	[35/68] office_21  7405s
+7819.3s	340	[36/68] office_22  7530s
+7960.5s	341	[37/68] office_23  7671s
+8.3s	342	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s	343	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s	344	0.00s - to python to disable frozen modules.
+8.3s	345	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s	346	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s	347	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s	348	0.00s - to python to disable frozen modules.
+8.9s	349	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+113.3s	350	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	351	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	352	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	353	Using CPython 3.11.18
+113.3s	354	Creating virtual environment at: venv
+113.3s	355	Activate with: source venv/bin/activate
+113.3s	356	
+113.3s	357	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	358	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	359	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	360	Using CPython 3.11.18
+113.3s	361	Creating virtual environment at: venv
+113.3s	362	Activate with: source venv/bin/activate
+114.3s	363	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+114.3s	364	
+114.3s	365	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+113.3s	366	Pointcept at 314afb3 2023-12-31
+113.3s	367	OK 2.8.0+cu126 Tesla T4
+113.5s	368	/kaggle/working
+183.3s	369	rooms in Area_5: 68
+183.3s	370	checkpoint: 529 MB
+183.7s	371	-rw-r--r-- 1 root root  8783 Nov  7 16:16 analyze.py
+183.7s	372	-rw-r--r-- 1 root root 18905 Nov  7 16:16 run_exp.py
+183.7s	373	-rw-r--r-- 1 root root  5777 Nov  7 16:16 sal_gpu.py
+183.7s	374	-rw-r--r-- 1 root root  6349 Nov  7 16:16 samplers.py
+183.7s	375	1
+243.2s	376	[model] config.py not found, using the built-in S3DIS config
+243.2s	377	[model] backbone: missing=0 unexpected=0
+243.2s	378	[model] head: missing=0 unexpected=0
+243.2s	379	[selftest] curv: max |gpu - numpy| = 1.51e-07
+243.2s	380	[selftest] col: max |gpu - numpy| = 1.40e-07
+243.2s	381	[selftest] rank correlation with kNN(k=16) curvature: 0.978
+243.2s	382	[selftest] 180535 points: curvature 25.9 ms, colour 23.6 ms
+243.2s	383	[1/2] WC_1  44s
+277.2s	384	[2/2] WC_2  78s
+277.2s	385	
+277.2s	386	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+277.2s	387	full               1.00  0.862    0.829     0.0   771.9   8.2
+277.2s	388	cws_isprs          0.50  0.696    0.732    24.0   478.7   6.0
+277.2s	389	fps                0.50  0.696    0.776   578.8   491.6   3.7
+277.2s	390	grid_coarse        0.50  0.823    0.736   541.9   374.4   7.9
+277.2s	391	ours               0.50  0.709    0.808    21.8   484.8   4.7
+277.2s	392	ours_gc_sched      0.50  0.749    0.825    40.5   485.4   4.7
+277.2s	393	ours_sched         0.50  0.709    0.808    21.7   483.4   4.7
+277.2s	394	random             0.50  0.714    0.773     1.3   486.7   4.1
+277.2s	395	voxel              0.50  0.694    0.772   510.6   491.3   3.7
+277.2s	396	cws_isprs          0.25  0.486    0.621    23.4   307.8   5.8
+277.2s	397	fps                0.25  0.556    0.530   318.5   362.3   1.1
+277.2s	398	grid_coarse        0.25  0.719    0.633   507.9   251.0   8.5
+277.2s	399	ours               0.25  0.606    0.704    21.5   337.5   2.5
+277.2s	400	ours_gc_sched      0.25  0.604    0.687    40.4   336.5   2.5
+277.2s	401	ours_sched         0.25  0.606    0.704    21.5   338.0   2.5
+277.2s	402	random             0.25  0.574    0.537     0.9   339.0   2.1
+277.2s	403	voxel              0.25  0.569    0.571   506.1   346.1   1.5
+277.2s	404	cws_isprs          0.15  0.252    0.373    23.5   236.5   5.1
+277.2s	405	fps                0.15  0.167    0.013   205.1   291.7   0.2
+277.2s	406	grid_coarse        0.15  0.624    0.558   475.4   192.8   8.6
+277.2s	407	ours               0.15  0.477    0.464    21.5   267.2   1.5
+277.2s	408	ours_gc_sched      0.15  0.519    0.529    40.3   258.3   2.0
+277.2s	409	ours_sched         0.15  0.445    0.489    21.6   258.0   2.0
+277.2s	410	random             0.15  0.499    0.215     0.4   267.8   1.2
+277.2s	411	voxel              0.15  0.415    0.163   494.3   276.9   0.7
+277.2s	412	cws_isprs          0.10  0.187    0.334    22.9   193.4   4.2
+277.2s	413	fps                0.10  0.001    0.000   147.7   242.6   0.0
+277.2s	414	grid_coarse        0.10  0.569    0.572   470.9   133.8   8.7
+277.2s	415	ours               0.10  0.256    0.139    21.6   224.9   1.0
+277.2s	416	ours_gc_sched      0.10  0.361    0.311    40.3   205.4   1.8
+277.2s	417	ours_sched         0.10  0.225    0.321    21.5   211.6   1.7
+277.2s	418	random             0.10  0.308    0.046     0.4   227.6   0.8
+277.2s	419	voxel              0.10  0.087    0.009   474.6   249.9   0.4
+277.2s	420	cws_isprs          0.05  0.099    0.109    26.2   140.1   2.7
+277.2s	421	fps                0.05  0.000    0.000    96.9   182.3   0.0
+277.2s	422	grid_coarse        0.05  0.545    0.314   448.0    95.4   9.1
+277.2s	423	ours               0.05  0.013    0.001    62.1   171.5   0.5
+277.2s	424	ours_gc_sched      0.05  0.069    0.030    40.4   155.9   0.9
+277.2s	425	ours_sched         0.05  0.048    0.019    42.7   154.4   0.9
+277.2s	426	random             0.05  0.016    0.003     1.2   170.0   0.4
+277.2s	427	voxel              0.05  0.000    0.000   447.8   180.8   0.2
+277.2s	428	
+277.2s	429	Saved smoke.json and smoke.npz
+279.7s	430	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+279.7s	431	baseline OK
+400.5s	432	[model] config.py not found, using the built-in S3DIS config
+400.5s	433	[model] backbone: missing=0 unexpected=0
+400.5s	434	[model] head: missing=0 unexpected=0
+400.5s	435	[1/68] WC_1  111s
+500.3s	436	[2/68] WC_2  211s
+665.0s	437	[3/68] conferenceRoom_1  376s
+999.8s	438	[4/68] conferenceRoom_2  710s
+1253.8s	439	[5/68] conferenceRoom_3  964s
+1838.3s	440	[6/68] hallway_1  1549s
+2026.6s	441	[7/68] hallway_10  1737s
+2144.3s	442	[8/68] hallway_11  1855s
+2262.6s	443	[9/68] hallway_12  1973s
+2463.8s	444	[10/68] hallway_13  2174s
+2575.9s	445	[11/68] hallway_14  2287s
+2776.2s	446	[12/68] hallway_15  2487s
+3611.1s	447	[13/68] hallway_2  3322s
+3806.2s	448	[14/68] hallway_3  3517s
+3959.9s	449	[15/68] hallway_4  3670s
+4436.9s	450	[16/68] hallway_5  4147s
+4604.3s	451	[17/68] hallway_6  4315s
+4797.9s	452	[18/68] hallway_7  4508s
+4873.6s	453	[19/68] hallway_8  4584s
+5061.3s	454	[20/68] hallway_9  4772s
+5250.3s	455	[21/68] lobby_1  4961s
+5380.2s	456	[22/68] office_1  5091s
+5498.9s	457	[23/68] office_10  5210s
+5635.6s	458	[24/68] office_11  5346s
+5770.4s	459	[25/68] office_12  5481s
+5944.2s	460	[26/68] office_13  5655s
+6144.5s	461	[27/68] office_14  5855s
+6361.8s	462	[28/68] office_15  6072s
+6478.6s	463	[29/68] office_16  6189s
+6636.9s	464	[30/68] office_17  6348s
+6848.4s	465	[31/68] office_18  6559s
+7128.3s	466	[32/68] office_19  6839s
+7266.5s	467	[33/68] office_2  6977s
+7345.4s	468	[34/68] office_20  7056s
+7694.9s	469	[35/68] office_21  7405s
+7819.3s	470	[36/68] office_22  7530s
+7960.5s	471	[37/68] office_23  7671s
+8243.1s	472	[38/68] office_24  7954s
+8342.1s	473	[39/68] office_25  8053s
+8460.5s	474	[40/68] office_26  8171s
+8575.8s	475	[41/68] office_27  8286s
+8699.3s	476	[42/68] office_28  8410s
+8990.1s	477	[43/68] office_29  8701s
+9112.0s	478	[44/68] office_3  8823s
+9187.1s	479	[45/68] office_30  8898s
+9317.4s	480	[46/68] office_31  9028s
+9445.3s	481	[47/68] office_32  9156s
+9578.9s	482	[48/68] office_33  9290s
+9720.8s	483	[49/68] office_34  9431s
+9863.2s	484	[50/68] office_35  9574s
+10068.0s	485	[51/68] office_36  9779s
+10566.1s	486	[52/68] office_37  10277s
+11102.8s	487	[53/68] office_38  10813s
+11252.6s	488	[54/68] office_39  10963s
+11383.0s	489	[55/68] office_4  11094s
+11845.9s	490	[56/68] office_40  11557s
+12081.5s	491	[57/68] office_41  11792s
+12215.4s	492	[58/68] office_42  11926s
+8.3s	493	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s	494	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s	495	0.00s - to python to disable frozen modules.
+8.3s	496	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.9s	497	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s	498	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s	499	0.00s - to python to disable frozen modules.
+8.9s	500	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+113.3s	501	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	502	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	503	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	504	Using CPython 3.11.18
+113.3s	505	Creating virtual environment at: venv
+113.3s	506	Activate with: source venv/bin/activate
+113.3s	507	
+113.3s	508	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+113.3s	509	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+113.3s	510	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+113.3s	511	Using CPython 3.11.18
+113.3s	512	Creating virtual environment at: venv
+113.3s	513	Activate with: source venv/bin/activate
+114.3s	514	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+114.3s	515	
+114.3s	516	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+113.3s	517	Pointcept at 314afb3 2023-12-31
+113.3s	518	OK 2.8.0+cu126 Tesla T4
+113.5s	519	/kaggle/working
+183.3s	520	rooms in Area_5: 68
+183.3s	521	checkpoint: 529 MB
+183.7s	522	-rw-r--r-- 1 root root  8783 Nov  7 16:16 analyze.py
+183.7s	523	-rw-r--r-- 1 root root 18905 Nov  7 16:16 run_exp.py
+183.7s	524	-rw-r--r-- 1 root root  5777 Nov  7 16:16 sal_gpu.py
+183.7s	525	-rw-r--r-- 1 root root  6349 Nov  7 16:16 samplers.py
+183.7s	526	1
+243.2s	527	[model] config.py not found, using the built-in S3DIS config
+243.2s	528	[model] backbone: missing=0 unexpected=0
+243.2s	529	[model] head: missing=0 unexpected=0
+243.2s	530	[selftest] curv: max |gpu - numpy| = 1.51e-07
+243.2s	531	[selftest] col: max |gpu - numpy| = 1.40e-07
+243.2s	532	[selftest] rank correlation with kNN(k=16) curvature: 0.978
+243.2s	533	[selftest] 180535 points: curvature 25.9 ms, colour 23.6 ms
+243.2s	534	[1/2] WC_1  44s
+277.2s	535	[2/2] WC_2  78s
+277.2s	536	
+277.2s	537	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+277.2s	538	full               1.00  0.862    0.829     0.0   771.9   8.2
+277.2s	539	cws_isprs          0.50  0.696    0.732    24.0   478.7   6.0
+277.2s	540	fps                0.50  0.696    0.776   578.8   491.6   3.7
+277.2s	541	grid_coarse        0.50  0.823    0.736   541.9   374.4   7.9
+277.2s	542	ours               0.50  0.709    0.808    21.8   484.8   4.7
+277.2s	543	ours_gc_sched      0.50  0.749    0.825    40.5   485.4   4.7
+277.2s	544	ours_sched         0.50  0.709    0.808    21.7   483.4   4.7
+277.2s	545	random             0.50  0.714    0.773     1.3   486.7   4.1
+277.2s	546	voxel              0.50  0.694    0.772   510.6   491.3   3.7
+277.2s	547	cws_isprs          0.25  0.486    0.621    23.4   307.8   5.8
+277.2s	548	fps                0.25  0.556    0.530   318.5   362.3   1.1
+277.2s	549	grid_coarse        0.25  0.719    0.633   507.9   251.0   8.5
+277.2s	550	ours               0.25  0.606    0.704    21.5   337.5   2.5
+277.2s	551	ours_gc_sched      0.25  0.604    0.687    40.4   336.5   2.5
+277.2s	552	ours_sched         0.25  0.606    0.704    21.5   338.0   2.5
+277.2s	553	random             0.25  0.574    0.537     0.9   339.0   2.1
+277.2s	554	voxel              0.25  0.569    0.571   506.1   346.1   1.5
+277.2s	555	cws_isprs          0.15  0.252    0.373    23.5   236.5   5.1
+277.2s	556	fps                0.15  0.167    0.013   205.1   291.7   0.2
+277.2s	557	grid_coarse        0.15  0.624    0.558   475.4   192.8   8.6
+277.2s	558	ours               0.15  0.477    0.464    21.5   267.2   1.5
+277.2s	559	ours_gc_sched      0.15  0.519    0.529    40.3   258.3   2.0
+277.2s	560	ours_sched         0.15  0.445    0.489    21.6   258.0   2.0
+277.2s	561	random             0.15  0.499    0.215     0.4   267.8   1.2
+277.2s	562	voxel              0.15  0.415    0.163   494.3   276.9   0.7
+277.2s	563	cws_isprs          0.10  0.187    0.334    22.9   193.4   4.2
+277.2s	564	fps                0.10  0.001    0.000   147.7   242.6   0.0
+277.2s	565	grid_coarse        0.10  0.569    0.572   470.9   133.8   8.7
+277.2s	566	ours               0.10  0.256    0.139    21.6   224.9   1.0
+277.2s	567	ours_gc_sched      0.10  0.361    0.311    40.3   205.4   1.8
+277.2s	568	ours_sched         0.10  0.225    0.321    21.5   211.6   1.7
+277.2s	569	random             0.10  0.308    0.046     0.4   227.6   0.8
+277.2s	570	voxel              0.10  0.087    0.009   474.6   249.9   0.4
+277.2s	571	cws_isprs          0.05  0.099    0.109    26.2   140.1   2.7
+277.2s	572	fps                0.05  0.000    0.000    96.9   182.3   0.0
+277.2s	573	grid_coarse        0.05  0.545    0.314   448.0    95.4   9.1
+277.2s	574	ours               0.05  0.013    0.001    62.1   171.5   0.5
+277.2s	575	ours_gc_sched      0.05  0.069    0.030    40.4   155.9   0.9
+277.2s	576	ours_sched         0.05  0.048    0.019    42.7   154.4   0.9
+277.2s	577	random             0.05  0.016    0.003     1.2   170.0   0.4
+277.2s	578	voxel              0.05  0.000    0.000   447.8   180.8   0.2
+277.2s	579	
+277.2s	580	Saved smoke.json and smoke.npz
+279.7s	581	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+279.7s	582	baseline OK
+400.5s	583	[model] config.py not found, using the built-in S3DIS config
+400.5s	584	[model] backbone: missing=0 unexpected=0
+400.5s	585	[model] head: missing=0 unexpected=0
+400.5s	586	[1/68] WC_1  111s
+500.3s	587	[2/68] WC_2  211s
+665.0s	588	[3/68] conferenceRoom_1  376s
+999.8s	589	[4/68] conferenceRoom_2  710s
+1253.8s	590	[5/68] conferenceRoom_3  964s
+1838.3s	591	[6/68] hallway_1  1549s
+2026.6s	592	[7/68] hallway_10  1737s
+2144.3s	593	[8/68] hallway_11  1855s
+2262.6s	594	[9/68] hallway_12  1973s
+2463.8s	595	[10/68] hallway_13  2174s
+2575.9s	596	[11/68] hallway_14  2287s
+2776.2s	597	[12/68] hallway_15  2487s
+3611.1s	598	[13/68] hallway_2  3322s
+3806.2s	599	[14/68] hallway_3  3517s
+3959.9s	600	[15/68] hallway_4  3670s
+4436.9s	601	[16/68] hallway_5  4147s
+4604.3s	602	[17/68] hallway_6  4315s
+4797.9s	603	[18/68] hallway_7  4508s
+4873.6s	604	[19/68] hallway_8  4584s
+5061.3s	605	[20/68] hallway_9  4772s
+5250.3s	606	[21/68] lobby_1  4961s
+5380.2s	607	[22/68] office_1  5091s
+5498.9s	608	[23/68] office_10  5210s
+5635.6s	609	[24/68] office_11  5346s
+5770.4s	610	[25/68] office_12  5481s
+5944.2s	611	[26/68] office_13  5655s
+6144.5s	612	[27/68] office_14  5855s
+6361.8s	613	[28/68] office_15  6072s
+6478.6s	614	[29/68] office_16  6189s
+6636.9s	615	[30/68] office_17  6348s
+6848.4s	616	[31/68] office_18  6559s
+7128.3s	617	[32/68] office_19  6839s
+7266.5s	618	[33/68] office_2  6977s
+7345.4s	619	[34/68] office_20  7056s
+7694.9s	620	[35/68] office_21  7405s
+7819.3s	621	[36/68] office_22  7530s
+7960.5s	622	[37/68] office_23  7671s
+8243.1s	623	[38/68] office_24  7954s
+8342.1s	624	[39/68] office_25  8053s
+8460.5s	625	[40/68] office_26  8171s
+8575.8s	626	[41/68] office_27  8286s
+8699.3s	627	[42/68] office_28  8410s
+8990.1s	628	[43/68] office_29  8701s
+9112.0s	629	[44/68] office_3  8823s
+9187.1s	630	[45/68] office_30  8898s
+9317.4s	631	[46/68] office_31  9028s
+9445.3s	632	[47/68] office_32  9156s
+9578.9s	633	[48/68] office_33  9290s
+9720.8s	634	[49/68] office_34  9431s
+9863.2s	635	[50/68] office_35  9574s
+10068.0s	636	[51/68] office_36  9779s
+10566.1s	637	[52/68] office_37  10277s
+11102.8s	638	[53/68] office_38  10813s
+11252.6s	639	[54/68] office_39  10963s
+11383.0s	640	[55/68] office_4  11094s
+11845.9s	641	[56/68] office_40  11557s
+12081.5s	642	[57/68] office_41  11792s
+12215.4s	643	[58/68] office_42  11926s
+12333.1s	644	[59/68] office_5  12044s
+12453.9s	645	[60/68] office_6  12165s
+12587.9s	646	[61/68] office_7  12299s
+12728.7s	647	[62/68] office_8  12439s
+12852.8s	648	[63/68] office_9  12563s
+12963.1s	649	[64/68] pantry_1  12674s
+13067.4s	650	[65/68] storage_1  12778s
+13193.8s	651	[66/68] storage_2  12904s
+13224.1s	652	[67/68] storage_3  12935s
+13331.7s	653	[68/68] storage_4  13042s
+13333.2s	654	
+13333.2s	655	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+13333.2s	656	full               1.00  0.711    0.730     0.0  1549.7   8.6
+13333.2s	657	cws_isprs          0.50  0.644    0.634    46.4   930.9   6.6
+13333.2s	658	fps                0.50  0.650    0.622  1621.9   990.5   3.9
+13333.2s	659	grid_coarse        0.50  0.667    0.641   994.5   758.0   8.2
+13333.2s	660	ours               0.50  0.665    0.652    41.4   952.2   5.1
+13333.2s	661	ours_gc_sched      0.50  0.670    0.673    77.9   952.0   5.1
+13333.2s	662	ours_sched         0.50  0.665    0.652    41.4   950.8   5.1
+13333.2s	663	random             0.50  0.649    0.633     2.5   959.3   4.3
+13333.2s	664	voxel              0.50  0.650    0.632   978.8   985.0   3.9
+13333.2s	665	cws_isprs          0.25  0.457    0.489    45.4   575.3   6.1
+13333.2s	666	fps                0.25  0.479    0.337   866.8   685.0   1.2
+13333.2s	667	grid_coarse        0.25  0.502    0.443   953.5   373.2   8.9
+13333.2s	668	ours               0.25  0.553    0.465    41.1   627.4   2.6
+13333.2s	669	ours_gc_sched      0.25  0.553    0.470    77.7   625.3   2.7
+13333.2s	670	ours_sched         0.25  0.553    0.465    41.2   626.8   2.6
+13333.2s	671	random             0.25  0.520    0.390     1.7   632.9   2.2
+13333.2s	672	voxel              0.25  0.509    0.379   939.1   666.5   1.6
+13333.2s	673	cws_isprs          0.15  0.305    0.333    45.0   419.7   5.3
+13333.2s	674	fps                0.15  0.126    0.036   557.7   527.8   0.2
+13333.2s	675	grid_coarse        0.15  0.357    0.387   917.4   254.0   9.2
+13333.2s	676	ours               0.15  0.382    0.284    41.1   478.1   1.6
+13333.2s	677	ours_gc_sched      0.15  0.389    0.343    77.6   454.3   2.2
+13333.2s	678	ours_sched         0.15  0.386    0.354    41.1   459.4   2.2
+13333.2s	679	random             0.15  0.362    0.190     1.2   481.3   1.3
+13333.2s	680	voxel              0.15  0.299    0.178   901.2   515.4   0.8
+13333.2s	681	cws_isprs          0.10  0.218    0.226    44.6   335.8   4.4
+13333.2s	682	fps                0.10  0.002    0.002   396.7   433.7   0.0
+13333.2s	683	grid_coarse        0.10  0.286    0.394   894.5   217.0   9.3
+13333.2s	684	ours               0.10  0.230    0.148    41.0   393.0   1.1
+13333.2s	685	ours_gc_sched      0.10  0.287    0.244    77.6   349.1   2.0
+13333.2s	686	ours_sched         0.10  0.265    0.245    41.0   357.0   2.0
+13333.2s	687	random             0.10  0.216    0.090     0.9   395.3   0.9
+13333.2s	688	voxel              0.10  0.105    0.068   880.7   428.3   0.5
+13333.2s	689	cws_isprs          0.05  0.118    0.087    44.4   237.0   3.1
+13333.2s	690	fps                0.05  0.000    0.001   232.3   325.1   0.0
+13333.2s	691	grid_coarse        0.05  0.214    0.435   855.0   124.3   9.6
+13333.2s	692	ours               0.05  0.053    0.023    41.2   288.8   0.5
+13333.2s	693	ours_gc_sched      0.05  0.116    0.068    77.6   255.1   1.0
+13333.2s	694	ours_sched         0.05  0.100    0.055    41.2   262.4   1.0
+13333.2s	695	random             0.05  0.033    0.010     0.6   294.4   0.4
+13333.2s	696	voxel              0.05  0.005    0.007   845.0   326.1   0.2
+13333.2s	697	
+13333.2s	698	Saved results_s3dis.json and results_s3dis.npz
+13334.8s	699	dataset=s3dis scenes=68 seeds=[0, 1, 2] small-instance threshold=5563 points
+13334.8s	700	/usr/local/lib/python3.13/dist-packages/numpy/lib/_nanfunctions_impl.py:2053: RuntimeWarning: Degrees of freedom <= 0 for slice.
+13334.8s	701	  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+13334.8s	702	FULL: mIoU=0.711 smallAcc=0.730 net=1550 ms occupancy=8.6
+13334.8s	703	
+13334.8s	704	mIoU  (mean +- std over seeds)
+13334.8s	705	sampler                    0.05           0.10           0.15           0.25           0.50
+13334.8s	706	random             0.033+-0.001   0.216+-0.001   0.362+-0.006   0.520+-0.003   0.649+-0.002
+13334.8s	707	voxel              0.005+-0.000   0.105+-0.001   0.299+-0.002   0.509+-0.002   0.650+-0.002
+13334.8s	708	grid_coarse        0.214+-0.002   0.286+-0.001   0.357+-0.005   0.502+-0.005   0.667+-0.004
+13334.8s	709	fps                0.000+-0.000   0.002+-0.000   0.126+-0.001   0.479+-0.003   0.650+-0.003
+13334.8s	710	cws_isprs          0.118+-0.002   0.218+-0.002   0.305+-0.003   0.457+-0.001   0.644+-0.003
+13334.8s	711	ours               0.053+-0.001   0.230+-0.001   0.382+-0.002   0.553+-0.002   0.665+-0.001
+13334.8s	712	ours_sched         0.100+-0.002   0.265+-0.004   0.386+-0.002   0.553+-0.002   0.665+-0.001
+13334.8s	713	ours_gc_sched      0.116+-0.002   0.287+-0.001   0.389+-0.000   0.553+-0.002   0.670+-0.003
+13334.8s	714	
+13334.8s	715	small-object accuracy  (mean +- std over seeds)
+13334.8s	716	sampler                    0.05           0.10           0.15           0.25           0.50
+13334.8s	717	random             0.010+-0.000   0.090+-0.004   0.190+-0.003   0.390+-0.008   0.633+-0.003
+13334.8s	718	voxel              0.007+-0.000   0.068+-0.002   0.178+-0.001   0.379+-0.005   0.632+-0.005
+13334.8s	719	grid_coarse        0.435+-0.008   0.394+-0.012   0.387+-0.007   0.443+-0.006   0.641+-0.009
+13334.8s	720	fps                0.001+-0.000   0.002+-0.000   0.036+-0.001   0.337+-0.003   0.622+-0.003
+13334.8s	721	cws_isprs          0.087+-0.001   0.226+-0.003   0.333+-0.001   0.489+-0.003   0.634+-0.000
+13334.8s	722	ours               0.023+-0.005   0.148+-0.002   0.284+-0.002   0.465+-0.005   0.652+-0.003
+13334.8s	723	ours_sched         0.055+-0.004   0.245+-0.003   0.354+-0.006   0.465+-0.005   0.652+-0.003
+13334.8s	724	ours_gc_sched      0.068+-0.006   0.244+-0.001   0.343+-0.003   0.470+-0.001   0.673+-0.003
+13334.8s	725	
+13334.8s	726	selection ms  (mean +- std over seeds)
+13334.8s	727	sampler                    0.05           0.10           0.15           0.25           0.50
+13334.8s	728	random                0.6+- 0.0      0.9+- 0.1      1.2+- 0.2      1.7+- 0.2      2.5+- 0.0
+13334.8s	729	voxel               845.0+- 3.3    880.7+- 1.0    901.2+- 4.1    939.1+- 7.1    978.8+- 2.0
+13334.8s	730	grid_coarse         855.0+- 1.2    894.5+- 3.3    917.4+- 0.8    953.5+- 4.3    994.5+- 3.9
+13334.8s	731	fps                 232.3+- 2.5    396.7+- 1.5    557.7+- 5.6    866.8+- 3.9   1621.9+-10.2
+13334.8s	732	cws_isprs            44.4+- 0.8     44.6+- 0.6     45.0+- 0.9     45.4+- 0.8     46.4+- 0.9
+13334.8s	733	ours                 41.2+- 1.0     41.0+- 0.8     41.1+- 0.8     41.1+- 0.8     41.4+- 0.8
+13334.8s	734	ours_sched           41.2+- 1.1     41.0+- 0.7     41.1+- 0.8     41.2+- 0.8     41.4+- 0.8
+13334.8s	735	ours_gc_sched        77.6+- 1.7     77.6+- 1.7     77.6+- 1.7     77.7+- 1.7     77.9+- 1.8
+13334.8s	736	
+13334.8s	737	input occupancy (of 26)  (mean +- std over seeds)
+13334.8s	738	sampler                    0.05           0.10           0.15           0.25           0.50
+13334.8s	739	random                  0.4            0.9            1.3            2.2            4.3    
+13334.8s	740	voxel                   0.2            0.5            0.8            1.6            3.9    
+13334.8s	741	grid_coarse             9.6            9.3            9.2            8.9            8.2    
+13334.8s	742	fps                     0.0            0.0            0.2            1.2            3.9    
+13334.8s	743	cws_isprs               3.1            4.4            5.3            6.1            6.6    
+13334.8s	744	ours                    0.5            1.1            1.6            2.6            5.1    
+13334.8s	745	ours_sched              1.0            2.0            2.2            2.6            5.1    
+13334.8s	746	ours_gc_sched           1.0            2.0            2.2            2.7            5.1    
+13334.8s	747	
+13334.8s	748	Paired bootstrap vs random over scenes (B=1000): diff [95% CI]
+13335.0s	749	  b=0.05 voxel            mIoU -0.028 [-0.032,-0.025]*   small -0.002 [-0.006,+0.001] 
+13335.1s	750	  b=0.05 grid_coarse      mIoU +0.181 [+0.171,+0.201]*   small +0.425 [+0.351,+0.501]*
+13335.3s	751	  b=0.05 fps              mIoU -0.033 [-0.038,-0.030]*   small -0.008 [-0.014,-0.004]*
+13335.4s	752	  b=0.05 cws_isprs        mIoU +0.085 [+0.075,+0.096]*   small +0.077 [+0.053,+0.108]*
+13335.6s	753	  b=0.05 ours             mIoU +0.020 [+0.016,+0.025]*   small +0.013 [+0.007,+0.021]*
+13335.7s	754	  b=0.05 ours_sched       mIoU +0.066 [+0.058,+0.076]*   small +0.046 [+0.026,+0.071]*
+13335.8s	755	  b=0.05 ours_gc_sched    mIoU +0.083 [+0.074,+0.095]*   small +0.059 [+0.036,+0.089]*
+13336.0s	756	  b=0.10 voxel            mIoU -0.111 [-0.124,-0.106]*   small -0.021 [-0.033,-0.011]*
+13336.1s	757	  b=0.10 grid_coarse      mIoU +0.070 [+0.056,+0.086]*   small +0.304 [+0.213,+0.391]*
+13336.3s	758	  b=0.10 fps              mIoU -0.215 [-0.238,-0.206]*   small -0.088 [-0.128,-0.053]*
+13336.4s	759	  b=0.10 cws_isprs        mIoU +0.001 [-0.014,+0.019]    small +0.137 [+0.110,+0.166]*
+13336.5s	760	  b=0.10 ours             mIoU +0.014 [+0.008,+0.020]*   small +0.059 [+0.043,+0.075]*
+13336.7s	761	  b=0.10 ours_sched       mIoU +0.049 [+0.033,+0.066]*   small +0.155 [+0.123,+0.192]*
+13336.8s	762	  b=0.10 ours_gc_sched    mIoU +0.071 [+0.056,+0.090]*   small +0.154 [+0.125,+0.187]*
+13337.0s	763	  b=0.15 voxel            mIoU -0.062 [-0.071,-0.056]*   small -0.012 [-0.020,-0.005]*
+13337.1s	764	  b=0.15 grid_coarse      mIoU -0.004 [-0.025,+0.017]    small +0.197 [+0.091,+0.298]*
+13337.2s	765	  b=0.15 fps              mIoU -0.236 [-0.264,-0.223]*   small -0.154 [-0.195,-0.117]*
+13337.4s	766	  b=0.15 cws_isprs        mIoU -0.057 [-0.074,-0.040]*   small +0.143 [+0.114,+0.178]*
+13337.5s	767	  b=0.15 ours             mIoU +0.020 [+0.013,+0.028]*   small +0.094 [+0.075,+0.113]*
+13337.7s	768	  b=0.15 ours_sched       mIoU +0.024 [+0.010,+0.039]*   small +0.164 [+0.134,+0.198]*
+13337.8s	769	  b=0.15 ours_gc_sched    mIoU +0.027 [+0.014,+0.041]*   small +0.153 [+0.126,+0.181]*
+13338.0s	770	  b=0.25 voxel            mIoU -0.011 [-0.018,-0.006]*   small -0.010 [-0.019,-0.002]*
+13338.1s	771	  b=0.25 grid_coarse      mIoU -0.018 [-0.049,+0.010]    small +0.054 [-0.020,+0.118] 
+13338.3s	772	  b=0.25 fps              mIoU -0.040 [-0.053,-0.031]*   small -0.053 [-0.069,-0.037]*
+13338.4s	773	  b=0.25 cws_isprs        mIoU -0.063 [-0.081,-0.048]*   small +0.099 [+0.070,+0.126]*
+13338.5s	774	  b=0.25 ours             mIoU +0.033 [+0.024,+0.042]*   small +0.076 [+0.059,+0.093]*
+13338.7s	775	  b=0.25 ours_sched       mIoU +0.033 [+0.025,+0.042]*   small +0.076 [+0.059,+0.092]*
+13338.8s	776	  b=0.25 ours_gc_sched    mIoU +0.033 [+0.021,+0.048]*   small +0.081 [+0.064,+0.097]*
+13338.9s	777	  b=0.50 voxel            mIoU +0.001 [-0.005,+0.008]    small -0.000 [-0.007,+0.008] 
+13339.1s	778	  b=0.50 grid_coarse      mIoU +0.017 [-0.006,+0.041]    small +0.008 [-0.019,+0.035] 
+13339.2s	779	  b=0.50 fps              mIoU +0.001 [-0.005,+0.008]    small -0.010 [-0.017,-0.003]*
+13339.4s	780	  b=0.50 cws_isprs        mIoU -0.006 [-0.014,+0.002]    small +0.001 [-0.037,+0.034] 
+13339.5s	781	  b=0.50 ours             mIoU +0.016 [+0.010,+0.022]*   small +0.019 [+0.002,+0.037]*
+13339.6s	782	  b=0.50 ours_sched       mIoU +0.016 [+0.010,+0.021]*   small +0.019 [+0.001,+0.037]*
+13339.8s	783	  b=0.50 ours_gc_sched    mIoU +0.020 [+0.013,+0.027]*   small +0.041 [+0.024,+0.057]*
+13339.8s	784	
+13339.8s	785	Per-class IoU at budget 0.25
+13339.8s	786	class             full       random        voxel  grid_coarse          fps    cws_isprs         ours   ours_sched ours_gc_sche
+13339.8s	787	ceiling          0.915        0.873        0.873        0.933        0.867        0.708        0.876        0.876        0.875
+13339.8s	788	floor            0.982        0.963        0.960        0.969        0.949        0.909        0.964        0.964        0.967
+13339.8s	789	wall             0.853        0.730        0.718        0.832        0.706        0.543        0.734        0.734        0.700
+13339.8s	790	beam             0.000        0.004        0.003        0.000        0.002        0.000        0.001        0.001        0.001
+13339.8s	791	column           0.467        0.203        0.178        0.524        0.158        0.247        0.265        0.265        0.269
+13339.8s	792	window           0.623        0.487        0.440        0.515        0.375        0.325        0.505        0.505        0.508
+13339.8s	793	door             0.764        0.281        0.320        0.339        0.276        0.401        0.393        0.393        0.416
+13339.8s	794	table            0.815        0.678        0.647        0.492        0.605        0.577        0.708        0.708        0.714
+13339.8s	795	chair            0.918        0.834        0.832        0.326        0.790        0.822        0.862        0.862        0.865
+13339.8s	796	sofa             0.716        0.223        0.194        0.186        0.106        0.280        0.334        0.334        0.274
+13339.8s	797	bookcase         0.782        0.648        0.638        0.644        0.607        0.631        0.670        0.670        0.681
+13339.8s	798	board            0.820        0.575        0.583        0.348        0.623        0.113        0.528        0.528        0.565
+13339.8s	799	clutter          0.591        0.259        0.226        0.419        0.168        0.383        0.344        0.344        0.359
+13341.2s	800	/usr/local/lib/python3.13/dist-packages/numpy/lib/_nanfunctions_impl.py:2053: RuntimeWarning: Degrees of freedom <= 0 for slice.
+13341.2s	801	  var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+13341.4s	802	Saved results_s3dis_report.txt, results_s3dis_tables.tex, results_s3dis_main.png, results_s3dis_occupancy.png
+13344.4s	803	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+13344.4s	804	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+13344.5s	805	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+13344.5s	806	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+13345.3s	807	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+13345.4s	808	[NbConvertApp] Writing 81134 bytes to __notebook__.ipynb
+13347.9s	809	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+13348.5s	810	[NbConvertApp] Writing 350137 bytes to __results__.html

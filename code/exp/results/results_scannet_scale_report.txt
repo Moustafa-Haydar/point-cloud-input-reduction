@@ -1,0 +1,52 @@
+dataset=scannet scenes=312 seeds=[0, 1] small-instance threshold=1821 points
+FULL: mIoU=0.756 smallAcc=0.850 net=537 ms occupancy=7.8
+
+mIoU  (mean +- std over seeds)
+sampler                    0.25
+random             0.706+-0.003
+
+small-object accuracy  (mean +- std over seeds)
+sampler                    0.25
+random             0.754+-0.000
+
+selection ms  (mean +- std over seeds)
+sampler                    0.25
+random                0.4+- 0.0
+
+input occupancy (of 26)  (mean +- std over seeds)
+sampler                    0.25
+random                  1.9    
+
+Paired bootstrap vs random over scenes (B=500): diff [95% CI]
+
+Per-class IoU at budget 0.25
+class             full       random
+wall             0.858        0.830
+floor            0.951        0.931
+cabinet          0.680        0.648
+bed              0.824        0.784
+chair            0.917        0.884
+sofa             0.849        0.829
+table            0.774        0.740
+door             0.712        0.617
+window           0.729        0.653
+bookshelf        0.826        0.806
+picture          0.379        0.252
+counter          0.691        0.599
+desk             0.702        0.663
+curtain          0.757        0.678
+refrigerator     0.697        0.609
+shower curtain   0.685        0.676
+toilet           0.926        0.905
+sink             0.683        0.650
+bathtub          0.869        0.810
+otherfurniture   0.605        0.560
+
+Grid-scale diagnostic: all input points, network told the scene is s x its size (s < 1 merges points = re-voxelisation at 2 cm / s). Diff vs full input [95% CI]
+ scale   kept   occ   mIoU  small   diff mIoU vs full
+  0.50   0.35  10.5  0.577  0.673   -0.178 [-0.199,-0.160]
+  0.67   0.56   9.3  0.739  0.804   -0.017 [-0.027,-0.006]
+  0.80   0.69   8.1  0.758  0.840   +0.002 [-0.006,+0.009]
+  1.25   0.93   4.1  0.737  0.838   -0.018 [-0.026,-0.011]
+  1.50   0.97   2.7  0.693  0.814   -0.063 [-0.073,-0.051]
+  2.00   0.99   1.2  0.446  0.645   -0.310 [-0.326,-0.292]

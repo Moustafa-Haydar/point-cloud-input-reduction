@@ -1,0 +1,9 @@
+dataset=scannet model=ptv3 scenes=312: grid_fast vs voxel_fast, choice from k random scenes (seed 0), evaluated on all scenes (mean of seeds)
+budget  grid_fast voxel_fast       best   k=3: agree regret   k=5: agree regret   k=10: agree regret
+  0.05      0.065      0.206 voxel_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.10      0.103      0.560 voxel_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.15      0.165      0.658 voxel_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.25      0.377      0.709 voxel_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.35      0.574      0.728 voxel_fast           96.0%  0.006           99.2%  0.001           99.7%  0.000
+  0.50      0.709      0.745 voxel_fast           79.1%  0.008           81.1%  0.007           88.6%  0.004
+  0.75      0.752      0.759 voxel_fast           54.2%  0.003           55.3%  0.003           62.3%  0.002

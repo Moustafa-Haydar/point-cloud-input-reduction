@@ -1,0 +1,46 @@
+dataset=scannet model=sonata: object-class mIoU over cabinet, bed, chair, sofa, table, bookshelf, picture, counter, desk, curtain, refrigerator, shower curtain, toilet, sink, bathtub, otherfurniture
+full input: 0.690
+sampler            0.05    0.10    0.15    0.25    0.35    0.50    0.75
+random            0.401   0.623   0.647   0.667   0.676   0.686   0.691
+voxel_fast        0.417   0.626   0.651   0.664   0.671   0.684   0.691
+grid_fast         0.039   0.123   0.227   0.426   0.554   0.649   0.683
+fps               0.421   0.625   0.650   0.662   0.669   0.683   0.691
+cws_isprs         0.237   0.407   0.577   0.647   0.668   0.682   0.690
+ours_gc_sched     0.303   0.491   0.630   0.670   0.680   0.688   0.692
+
+diff vs random [95% CI], paired bootstrap over scenes (B=2000)
+  b=0.05 voxel_fast      +0.016 [+0.010,+0.022]*
+  b=0.05 grid_fast       -0.362 [-0.382,-0.343]*
+  b=0.05 fps             +0.020 [+0.011,+0.028]*
+  b=0.05 cws_isprs       -0.164 [-0.177,-0.151]*
+  b=0.05 ours_gc_sched   -0.099 [-0.112,-0.087]*
+  b=0.10 voxel_fast      +0.003 [-0.001,+0.007] 
+  b=0.10 grid_fast       -0.500 [-0.521,-0.478]*
+  b=0.10 fps             +0.002 [-0.002,+0.007] 
+  b=0.10 cws_isprs       -0.216 [-0.230,-0.201]*
+  b=0.10 ours_gc_sched   -0.132 [-0.149,-0.113]*
+  b=0.15 voxel_fast      +0.004 [+0.001,+0.007]*
+  b=0.15 grid_fast       -0.420 [-0.442,-0.400]*
+  b=0.15 fps             +0.004 [+0.001,+0.007]*
+  b=0.15 cws_isprs       -0.069 [-0.083,-0.056]*
+  b=0.15 ours_gc_sched   -0.016 [-0.023,-0.010]*
+  b=0.25 voxel_fast      -0.003 [-0.005,-0.000]*
+  b=0.25 grid_fast       -0.241 [-0.260,-0.220]*
+  b=0.25 fps             -0.005 [-0.009,-0.002]*
+  b=0.25 cws_isprs       -0.020 [-0.026,-0.014]*
+  b=0.25 ours_gc_sched   +0.003 [+0.000,+0.006]*
+  b=0.35 voxel_fast      -0.005 [-0.008,-0.003]*
+  b=0.35 grid_fast       -0.122 [-0.135,-0.109]*
+  b=0.35 fps             -0.007 [-0.011,-0.004]*
+  b=0.35 cws_isprs       -0.008 [-0.013,-0.003]*
+  b=0.35 ours_gc_sched   +0.004 [+0.001,+0.007]*
+  b=0.50 voxel_fast      -0.001 [-0.003,+0.000] 
+  b=0.50 grid_fast       -0.037 [-0.045,-0.030]*
+  b=0.50 fps             -0.003 [-0.005,-0.001]*
+  b=0.50 cws_isprs       -0.004 [-0.007,-0.001]*
+  b=0.50 ours_gc_sched   +0.003 [+0.001,+0.004]*
+  b=0.75 voxel_fast      -0.000 [-0.001,+0.001] 
+  b=0.75 grid_fast       -0.008 [-0.012,-0.005]*
+  b=0.75 fps             +0.000 [-0.002,+0.002] 
+  b=0.75 cws_isprs       -0.001 [-0.003,+0.000] 
+  b=0.75 ours_gc_sched   +0.001 [-0.001,+0.002] 

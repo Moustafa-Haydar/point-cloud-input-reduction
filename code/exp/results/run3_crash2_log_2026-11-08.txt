@@ -1,0 +1,158 @@
+Time
+#
+Log Message
+6.4s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.4s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.4s	3	0.00s - to python to disable frozen modules.
+6.4s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.0s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.0s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.0s	7	0.00s - to python to disable frozen modules.
+7.0s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+123.2s	9	Pointcept at 314afb3 2023-12-31
+123.2s	10	OK 2.8.0+cu126 Tesla T4
+123.2s	11	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+123.2s	12	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+123.2s	13	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+123.2s	14	Using CPython 3.11.18
+123.2s	15	Creating virtual environment at: venv
+123.2s	16	Activate with: source venv/bin/activate
+123.2s	17	
+123.2s	18	warning: The `--system` flag has no effect, `uv venv` always ignores virtual environments when finding a Python interpreter; did you mean `--no-managed-python`?
+123.2s	19	Downloading cpython-3.11.18-linux-x86_64-gnu (download) (29.2MiB)
+123.2s	20	 Downloaded cpython-3.11.18-linux-x86_64-gnu (download)
+123.2s	21	Using CPython 3.11.18
+123.2s	22	Creating virtual environment at: venv
+123.2s	23	Activate with: source venv/bin/activate
+123.4s	24	/kaggle/working
+130.0s	25	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+130.0s	26	
+130.0s	27	Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+196.4s	28	rooms in Area_5: 68
+196.4s	29	checkpoint: 529 MB
+196.9s	30	-rw-r--r-- 1 root root  4948 Nov  7 22:51 analyze_fusion.py
+196.9s	31	-rw-r--r-- 1 root root  8959 Nov  7 22:51 analyze.py
+196.9s	32	-rw-r--r-- 1 root root 24479 Nov  7 22:51 run_exp.py
+196.9s	33	-rw-r--r-- 1 root root  5777 Nov  7 22:51 sal_gpu.py
+196.9s	34	-rw-r--r-- 1 root root 10492 Nov  7 22:51 samplers.py
+196.9s	35	7
+220.5s	36	[model] config.py not found, using the built-in s3dis config
+220.5s	37	[model] backbone: missing=0 unexpected=0
+220.5s	38	[model] head: missing=0 unexpected=0
+220.5s	39	[1/2] WC_1  11s
+228.2s	40	[2/2] WC_2  19s
+228.3s	41	/kaggle/working/run_exp.py:476: RuntimeWarning: Mean of empty slice
+228.3s	42	  mean = lambda key: np.nanmean([r.get(key, np.nan) for r in rs])
+228.3s	43	
+228.3s	44	sampler          budget   mIoU smallAcc  sel ms  net ms   occ
+228.3s	45	full               1.00  0.862    0.829     0.0   821.8   8.2
+228.3s	46	grid_fast          0.25  0.729    0.635     9.2   197.5   8.5
+228.3s	47	ours_gc_sched      0.25  0.604    0.687    43.8   338.3   2.5
+228.3s	48	fuse_avg_c100_s100   0.20  0.553    0.461    52.2   307.6   nan
+228.3s	49	fuse_gate_c100_s100   0.20  0.557    0.462    52.2   307.6   nan
+228.3s	50	fuse_max_c100_s100   0.20  0.556    0.469    52.2   307.6   nan
+228.3s	51	fuse_avg_c050_s050   0.10  0.509    0.240    52.0   237.7   nan
+228.3s	52	fuse_gate_c050_s050   0.10  0.536    0.254    52.0   237.7   nan
+228.3s	53	fuse_max_c050_s050   0.10  0.480    0.256    52.0   237.7   nan
+228.3s	54	grid_fast          0.10  0.546    0.473     9.5   110.5   8.7
+228.3s	55	ours_gc_sched      0.10  0.361    0.311    43.7   208.8   1.8
+228.3s	56	grid_fast          0.05  0.537    0.315    42.6    97.8   9.1
+228.3s	57	ours_gc_sched      0.05  0.069    0.030    63.6   156.5   0.9
+228.3s	58	
+228.3s	59	Saved smoke.json and smoke.npz
+230.3s	60	full-resolution mIoU on 2 smoke-test rooms: 0.862 (earlier runs: 0.81 on 3 rooms)
+230.3s	61	baseline OK
+282.8s	62	[model] config.py not found, using the built-in s3dis config
+282.8s	63	[model] backbone: missing=0 unexpected=0
+282.8s	64	[model] head: missing=0 unexpected=0
+282.8s	65	[1/68] WC_1  43s
+320.0s	66	[2/68] WC_2  80s
+381.3s	67	[3/68] conferenceRoom_1  141s
+401.7s	68	Traceback (most recent call last):
+401.7s	69	  File "/kaggle/working/run_exp.py", line 483, in <module>
+401.7s	70	    main()
+401.7s	71	  File "/kaggle/working/run_exp.py", line 392, in main
+401.7s	72	    assert len(keep) == m and len(np.unique(keep)) == m, f"{name} returned a bad selection"
+401.7s	73	           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+401.7s	74	AssertionError: grid_fast returned a bad selection
+403.2s	75	dataset=s3dis scenes=3 seeds=[0, 1] gate radius=0.05 m
+403.2s	76	
+403.2s	77	run                        budget      ms   mIoU  small
+403.2s	78	full                        1.000    1004  0.799  0.802
+403.2s	79	grid_fast                   0.050     102  0.355  0.087
+403.2s	80	grid_fast                   0.100     129  0.410  0.201
+403.2s	81	grid_fast                   0.150     167  0.349  0.178
+403.2s	82	grid_fast                   0.250     244  0.618  0.355
+403.2s	83	grid_fast                   0.350     328  0.609  0.425
+403.2s	84	grid_fast                   0.500     462  0.813  0.714
+403.2s	85	grid_fast                   0.750     784  0.759  0.811
+403.2s	86	ours_gc_sched               0.050     223  0.150  0.227
+403.2s	87	ours_gc_sched               0.100     282  0.366  0.422
+403.2s	88	ours_gc_sched               0.150     346  0.470  0.502
+403.2s	89	ours_gc_sched               0.250     446  0.597  0.593
+403.2s	90	ours_gc_sched               0.350     527  0.616  0.638
+403.2s	91	ours_gc_sched               0.500     631  0.652  0.735
+403.2s	92	ours_gc_sched               0.750     815  0.723  0.791
+403.2s	93	fuse_avg_c050_s050          0.100     316  0.387  0.105
+403.2s	94	fuse_avg_c050_s100          0.150     380  0.471  0.347
+403.2s	95	fuse_avg_c100_s050          0.150     346  0.437  0.209
+403.2s	96	fuse_avg_c100_s100          0.200     408  0.506  0.395
+403.2s	97	fuse_avg_c150_s100          0.250     445  0.429  0.333
+403.2s	98	fuse_avg_c250_s100          0.350     526  0.615  0.440
+403.2s	99	fuse_gate_c050_s050         0.100     316  0.391  0.105
+403.2s	100	fuse_gate_c050_s100         0.150     380  0.466  0.344
+403.2s	101	fuse_gate_c100_s050         0.150     346  0.438  0.212
+403.2s	102	fuse_gate_c100_s100         0.200     408  0.503  0.393
+403.2s	103	fuse_gate_c150_s100         0.250     445  0.422  0.331
+403.2s	104	fuse_gate_c250_s100         0.350     526  0.619  0.438
+403.2s	105	fuse_max_c050_s050          0.100     316  0.377  0.121
+403.2s	106	fuse_max_c050_s100          0.150     380  0.465  0.356
+403.2s	107	fuse_max_c100_s050          0.150     346  0.430  0.231
+403.2s	108	fuse_max_c100_s100          0.200     408  0.504  0.406
+403.2s	109	fuse_max_c150_s100          0.250     445  0.424  0.346
+403.2s	110	fuse_max_c250_s100          0.350     526  0.609  0.447
+403.2s	111	
+403.2s	112	Fusion vs grid_fast given AT LEAST the same time (paired bootstrap over scenes, B=2000)
+403.4s	113	  fuse_avg_c050_s050           316 ms  vs grid_fast@0.35 ( 328 ms): mIoU -0.222 [-0.282,-0.134]*  small -0.319 [-0.601,-0.164]*
+403.5s	114	  fuse_max_c050_s050           316 ms  vs grid_fast@0.35 ( 328 ms): mIoU -0.233 [-0.297,-0.166]*  small -0.303 [-0.548,-0.155]*
+403.7s	115	  fuse_gate_c050_s050          316 ms  vs grid_fast@0.35 ( 328 ms): mIoU -0.218 [-0.261,-0.109]*  small -0.320 [-0.593,-0.169]*
+403.9s	116	  fuse_avg_c050_s100           380 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.341 [-0.377,-0.270]*  small -0.367 [-0.557,-0.274]*
+404.0s	117	  fuse_max_c050_s100           380 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.347 [-0.377,-0.286]*  small -0.358 [-0.556,-0.265]*
+404.2s	118	  fuse_gate_c050_s100          380 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.346 [-0.384,-0.282]*  small -0.370 [-0.555,-0.282]*
+404.3s	119	  fuse_avg_c100_s050           346 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.376 [-0.417,-0.266]*  small -0.505 [-0.643,-0.169]*
+404.5s	120	  fuse_max_c100_s050           346 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.382 [-0.421,-0.277]*  small -0.483 [-0.631,-0.091]*
+404.6s	121	  fuse_gate_c100_s050          346 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.375 [-0.423,-0.255]*  small -0.501 [-0.648,-0.148]*
+404.8s	122	  fuse_avg_c100_s100           408 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.307 [-0.338,-0.263]*  small -0.318 [-0.377,-0.184]*
+404.9s	123	  fuse_max_c100_s100           408 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.309 [-0.341,-0.266]*  small -0.307 [-0.376,-0.154]*
+405.1s	124	  fuse_gate_c100_s100          408 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.309 [-0.343,-0.262]*  small -0.321 [-0.375,-0.180]*
+405.2s	125	  fuse_avg_c150_s100           445 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.383 [-0.459,-0.154]*  small -0.381 [-0.453,-0.256]*
+405.4s	126	  fuse_max_c150_s100           445 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.389 [-0.464,-0.160]*  small -0.368 [-0.437,-0.249]*
+405.5s	127	  fuse_gate_c150_s100          445 ms  vs grid_fast@0.50 ( 462 ms): mIoU -0.390 [-0.466,-0.160]*  small -0.383 [-0.456,-0.256]*
+405.7s	128	  fuse_avg_c250_s100           526 ms  vs grid_fast@0.75 ( 784 ms): mIoU -0.144 [-0.174,-0.038]*  small -0.371 [-0.541,-0.233]*
+405.8s	129	  fuse_max_c250_s100           526 ms  vs grid_fast@0.75 ( 784 ms): mIoU -0.150 [-0.177,-0.047]*  small -0.364 [-0.534,-0.212]*
+406.0s	130	  fuse_gate_c250_s100          526 ms  vs grid_fast@0.75 ( 784 ms): mIoU -0.140 [-0.171,-0.024]*  small -0.372 [-0.539,-0.233]*
+406.0s	131	
+406.0s	132	Per-class IoU: best fusion vs grid_fast at matched time and ours_gc_sched at the same total budget
+406.0s	133	class            fuse_gate_c250_s10           grid_fast       ours_gc_sched
+406.0s	134	ceiling                       0.945               0.966               0.945
+406.0s	135	floor                         0.976               0.989               0.984
+406.0s	136	wall                          0.723               0.805               0.722
+406.0s	137	beam                          0.000               0.000               0.000
+406.0s	138	column                        0.836               0.803               0.087
+406.0s	139	window                        0.743               0.583               0.545
+406.0s	140	door                          0.282               0.545               0.301
+406.0s	141	table                         0.910               0.548               0.508
+406.0s	142	chair                         0.477               0.953               0.949
+406.0s	143	sofa                          0.000               0.000               0.000
+406.0s	144	bookcase                      0.000               0.000               0.000
+406.0s	145	board                         0.015               0.860               0.790
+406.0s	146	clutter                       0.285               0.539               0.330
+406.7s	147	Saved results_run3_fusion_report.txt and results_run3_pareto.png
+409.5s	148	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+409.5s	149	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+409.6s	150	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+409.6s	151	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+410.3s	152	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+410.4s	153	[NbConvertApp] Writing 70279 bytes to __notebook__.ipynb
+413.0s	154	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+413.5s	155	[NbConvertApp] Writing 341828 bytes to __results__.html

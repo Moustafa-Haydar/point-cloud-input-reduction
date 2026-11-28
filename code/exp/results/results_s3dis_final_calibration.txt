@@ -1,0 +1,9 @@
+dataset=s3dis model=ptv3 scenes=68: grid_fast vs voxel_fast, choice from k random scenes (seed 0), evaluated on all scenes (mean of seeds)
+budget  grid_fast voxel_fast       best   k=3: agree regret   k=5: agree regret   k=10: agree regret
+  0.05      0.211      0.005  grid_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.10      0.291      0.108  grid_fast          100.0%  0.000          100.0%  0.000          100.0%  0.000
+  0.15      0.361      0.302  grid_fast           89.2%  0.006           94.0%  0.004           98.9%  0.001
+  0.25      0.486      0.504 voxel_fast           64.8%  0.006           70.8%  0.005           78.0%  0.004
+  0.35      0.564      0.584 voxel_fast           54.8%  0.009           58.8%  0.008           62.9%  0.007
+  0.50      0.642      0.643 voxel_fast           51.6%  0.000           44.7%  0.000           43.3%  0.000
+  0.75      0.704      0.694  grid_fast           54.4%  0.004           58.2%  0.004           63.2%  0.003
