@@ -1,7 +1,9 @@
-# Input Reduction for Frozen 3D Segmentation Networks
+# SaliCal: Saliency-Guided Input Reduction for Frozen 3D Segmentation Networks
 
-Giving a pretrained 3D semantic segmentation network **fewer points at test time**, without
-retraining it, and working out which points to keep and how to hand them over.
+**We propose SaliCal, a training-free method that runs a pretrained 3D semantic segmentation
+network on far fewer points at test time**, with no retraining, no fine-tuning and no change to
+the network itself. SaliCal decides which points to keep and, just as importantly, how to hand
+them over to the network.
 
 Code and results for a manuscript in preparation with Dr Abdallah El Chakik (Beirut Arab
 University). Everything below was measured, not estimated.
@@ -24,23 +26,23 @@ one turns out to matter more than the first:
    less detail. Same number of points either way. The network sees two completely different
    things.
 
-## What this repository contains
+## The method
 
-A training-free method with two parts, and the experiments that measure it.
+SaliCal has two parts.
 
-**A saliency-guided sampler.** Each point is scored by local curvature and colour contrast,
+**1. A saliency-guided sampler.** Each point is scored by local curvature and colour contrast,
 computed on the GPU over a hashed 2 cm grid with no neighbour search. The selection stays soft:
 every point keeps a non-zero chance of being drawn, part of the budget is reserved for uniform
 coverage, and how sharply the draw follows the scores adapts to the budget. Selection costs
 **18 ms** per ScanNet scene and **52 ms** per S3DIS room, around 3% of the network time.
 
-**A hand-off calibration step.** Run both hand-offs on three labelled scenes, keep the winner.
-That is it. It sounds trivial and it is the most valuable part of the method.
+**2. A hand-off calibration step.** Run both hand-offs on three labelled scenes, keep the
+winner. It sounds trivial, and it turns out to be the most valuable part of the method.
 
-## Results
+## What it achieves
 
-Three frozen checkpoints, 380 scenes, six samplers, budgets from 5% to 75%, paired bootstrap
-confidence intervals over scenes.
+Evaluated on three frozen checkpoints, 380 scenes, against five other samplers, at budgets from
+5% to 75%, with paired bootstrap confidence intervals over scenes.
 
 | Checkpoint | Full input | Random at 25% | Retained |
 |---|---|---|---|
@@ -57,7 +59,7 @@ answers. No one reports this, because the hand-off is usually buried in a data l
 more than 5 mIoU, three scenes choose correctly in at least 89% of trials, and the cost of
 choosing from three scenes instead of the whole test set is at most 0.9 mIoU.
 
-**The sampler helps where the network is fragile.** On S3DIS it gains 2 to 8 mIoU over random
+**The sampler gains most where the network is fragile.** On S3DIS it gains 2 to 8 mIoU over random
 sampling at every budget up to 50%. On the two ScanNet checkpoints it matches random from 25%
 upwards and loses to it below that. This is not noise, and the explanation is in the table
 above: a network that keeps 97% of its accuracy on a random quarter of the points has nothing
